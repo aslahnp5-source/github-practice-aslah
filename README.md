@@ -17,3 +17,6 @@ Aslah NP
 ## Fun Fact
 love to hear music
 
+## Hobbies
+- Coding small projects
+- Reading tech blogs
